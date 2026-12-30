@@ -1,6 +1,6 @@
 # Warehouse Management System (WMS)
 
-A full-stack web-based Warehouse Management System developed as an academic project at the University of the Thai Chamber of Commerce (UTCC) for **SP343: Special Topics in Computer Science Laboratory 2** and **SP333: Software Engineering**.
+A web-based Warehouse Management System developed as an academic project at the University of the Thai Chamber of Commerce (UTCC) for **SP343: Special Topics in Computer Science Laboratory 2** and **SP333: Software Engineering**.
 
 The application supports end-to-end inventory tracking, storage location management, stock movement logging (inbound, outbound, and internal transfers), and session-based user authentication.
 
@@ -9,7 +9,7 @@ The application supports end-to-end inventory tracking, storage location managem
 - **Authentication & Access Control:** User registration, login, and server-side session filtering (`SessionFilter`, `AuthController`).
 - **Admin User Management:** Manage system user accounts through an administrative interface.
 - **Inventory & Location Management:** Create, update, and browse products and warehouse storage locations.
-- **Stock Movement Tracking:** Record and review **Inbound**, **Outbound**, and **Transfer** logs for inventory auditing.
+- **Stock Movement Tracking:** Record and review **Inbound**, **Outbound**, and **Transfer** logs for inventory tracking.
 - **Operational Dashboard:** Centralized web interface for daily warehouse workflows.
 
 ## Tech Stack
